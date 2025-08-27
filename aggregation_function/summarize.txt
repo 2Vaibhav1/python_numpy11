@@ -1,0 +1,10 @@
+aggregate function usally used to find the summary from a dataset for example u  want to find the worth of the product, average product, highest product rate, lowest product rate.
+function name: and what it does
+
+function:             what it does
+np.sum(array)         add all elements
+np.mean(array)        calculate averages
+np.min(array)         min
+np.max(arra)          max
+np.std(array)         used to calculate standard deviation
+np.var(array)         to calculate variance

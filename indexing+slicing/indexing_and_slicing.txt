@@ -1,0 +1,14 @@
+indexing:-> is defined as selecting a particular element from an array , it is basically used to make searching for a element simple.
+--------------------------------------------------
+
+slicing:-> advanced of indexing, it used to pick multiple element from a given array, will speficy start and stop
+----------------------------------------------
+
+fancy indexing:-> n NumPy, fancy indexing allows us to use an array of indices to access multiple array elements at once.
+
+Fancy indexing can perform more advanced and efficient array operations, including conditional filtering, sorting, and so on.
+------------------------------------------------
+
+boolen masking:-> boolean indexing allows us to filter elements from an array based on a specific condition. We use boolean masks to specify the condition.
+
+---------------------------------------------------

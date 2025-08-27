@@ -1,0 +1,15 @@
+In NumPy, broadcasting is a way of performing operations (like addition, multiplication, etc.) on arrays of different shapes without making unnecessary copies of data or without using loops.
+
+👉 It automatically “stretches” smaller arrays along dimensions so they can match the shape of the larger array, following specific rules.
+
+-----------------------------------------------------
+how NumPy handles array of different shapes
+ there are three rules:
+  1. matching dimension:-
+  when array have same dimension
+
+  2. expanding single elements:-
+ for example- [1,2,3] +10 then ouput will be [11,12,13]
+
+ 3. incompatiable shapes:-
+ when shape does not match 

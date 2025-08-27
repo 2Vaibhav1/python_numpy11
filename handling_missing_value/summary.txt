@@ -1,0 +1,14 @@
+why???
+
+built in function to handle missing values:-
+
+1> np.isnan - detect missing values return boolen values
+2> np.nan_to_num() - replace missing value to another values
+3> np.isinf()- use to detect infinite values
+
+
+
+-------------------------------------------------------------
+np.isnan
+
+Nan:- Not a number

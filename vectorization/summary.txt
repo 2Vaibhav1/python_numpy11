@@ -1,0 +1,12 @@
+broadcasting = it expands smaller arrays to the larger array to match to the larger arrays
+faster than loop
+
+
+helps to convert 1d to 2d array
+-----------------------------------------------------------
+
+
+vectorization:= perform operation entirely in one go in complete array, 100x faster than normal loops
+
+used in matrix operation
+

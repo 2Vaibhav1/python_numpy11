@@ -1,0 +1,4 @@
+#used to filter the data on the basis of a given condition
+import numpy as np
+arr = np.array([10,20,30,40,50,60])
+print(arr[arr>25])

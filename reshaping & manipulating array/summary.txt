@@ -1,0 +1,10 @@
+reshaping is define as changing the dimension wihtout any changes in the given dataset
+for example convert 1d-> 2d change krna
+2d->3d change krna etc.
+we will use arr.reshape()
+and total number elements remain same
+---------------------------------------------
+
+difference between ravel and flatten
+.ravel()->view
+.flatten()->copy
